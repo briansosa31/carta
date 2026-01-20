@@ -3,10 +3,7 @@ const scene = document.getElementById("scene");
 const textEl = document.getElementById("text");
 const music = document.getElementById("music");
 
-const message = `Sé que últimamente las cosas no han sido fáciles y reconozco que la he embarrado.
-Me duele saber que mis acciones te causaron problemas, porque lo que menos quiero es lastimar a la persona que más amo.
-Te escribo esto no para que olvides lo que pasó mágicamente, sino para decirte que me importa lo que sientes y que estoy aquí,
-dispuesto a esforzarme para que estemos bien. Te amo y eres lo más importante para mí.`;
+const message = `Sé que he fallado y lo siento mucho. Me importas más de lo que imaginas y quiero esforzarme para que estemos bien. Te amo y eres lo más importante para mí ❤️.`;
 
 let i = 0;
 let started = false;
@@ -55,3 +52,4 @@ envelope.addEventListener("click", () => {
   setInterval(createHeart, 350);
   setInterval(createBgHeart, 220);
 });
+
